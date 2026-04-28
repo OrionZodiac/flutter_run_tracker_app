@@ -1,4 +1,4 @@
-<img width="380" height="851" alt="image" src="https://github.com/user-attachments/assets/c3bb8b24-10cf-40d1-b052-14dfceba096c" /># flutter_run_tracker_app
+# flutter_run_tracker_app
 
 
 <img width="300" src="https://github.com/user-attachments/assets/1d437da1-46e6-4ef3-a462-678642c19310" />
